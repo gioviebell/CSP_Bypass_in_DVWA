@@ -1,1 +1,1 @@
-alert("If you can read this, CSP has been bypassed on the low security level");
+alert("You've been Rick Rolled! CSP has been bypassed on the low security level... ");
